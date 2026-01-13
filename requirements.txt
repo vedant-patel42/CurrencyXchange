@@ -1,9 +1,11 @@
 fastapi 
 uvicorn 
-sqlalchemy 
+sqlalchemy
+pydantic 
 psycopg2-binary 
 alembic 
 python-jose 
 passlib[bcrypt] 
 python-multipart 
 pytest
+python-dotenv
