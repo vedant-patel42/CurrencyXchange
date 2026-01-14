@@ -1,5 +1,5 @@
 import uuid
-from sqlalchemy import Column, ForeignKey, UniqueConstraint, Numeric
+from sqlalchemy import Column, String, ForeignKey, UniqueConstraint, Numeric
 from sqlalchemy.dialects.postgresql import UUID
 
 from app.core.database import Base
