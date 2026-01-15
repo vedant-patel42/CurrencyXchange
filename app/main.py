@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from app.api import auth
+from app.api import auth, currency
 from app.core.database import engine, Base
 from dotenv import load_dotenv
 
@@ -8,6 +8,7 @@ load_dotenv()
 app = FastAPI()
 
 app.include_router(auth.router)
+app.include_router(currency.router)
 
 @app.get("/health")
 def read_root():
