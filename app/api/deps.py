@@ -1,4 +1,4 @@
-from fastapi import Dependsl
+from fastapi import Depends
 from fastapi.security import OAuth2PasswordBearer
 from jose import jwt, JWTError
 from sqlalchemy.orm import Session
