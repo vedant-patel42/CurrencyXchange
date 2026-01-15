@@ -140,6 +140,7 @@ Run requests in the suggested order (Auth → Wallets → Currency → Transfer)
 
 ### Project Structure (High Level)
 
+```
 app/
 ├── api/ # API routes
 ├── core/ # DB and security setup
@@ -148,5 +149,6 @@ app/
 ├── services/ # Business logic
 ├── tests/ # Unit/integration tests
 └── main.py # Application entry point
+```
 
 ### Notes: It is recommended to test the APIs using Swagger UI as Authorization is handled properly there. In Postman, you need to manually add the Authorization header with the Bearer token.
